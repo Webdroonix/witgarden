@@ -1,22 +1,32 @@
 [
   {
+    "plik": "2026-12-26-dbe341b9.jpg",
+    "opis": "",
+    "gora": false,
+    "fb": false
+  },
+  {
     "plik": "zdjecie1.jpg",
     "opis": "Prace ogrodnicze na działce",
-    "gora": true
+    "gora": true,
+    "fb": false
   },
   {
     "plik": "zdjecie2.jpg",
     "opis": "Przygotowanie podpór pod ogrodzenie",
-    "gora": false
+    "gora": false,
+    "fb": false
   },
   {
     "plik": "zdjecie3.jpg",
     "opis": "Przygotowana ziemia pod nasadzenia",
-    "gora": true
+    "gora": true,
+    "fb": false
   },
   {
     "plik": "zdjecie4.jpg",
     "opis": "Aranżacja kwiatowa z fontanną",
-    "gora": true
+    "gora": true,
+    "fb": false
   }
 ]
