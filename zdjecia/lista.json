@@ -1,0 +1,22 @@
+[
+  {
+    "plik": "zdjecie1.jpg",
+    "opis": "Prace ogrodnicze na działce",
+    "gora": true
+  },
+  {
+    "plik": "zdjecie2.jpg",
+    "opis": "Przygotowanie podpór pod ogrodzenie",
+    "gora": false
+  },
+  {
+    "plik": "zdjecie3.jpg",
+    "opis": "Przygotowana ziemia pod nasadzenia",
+    "gora": true
+  },
+  {
+    "plik": "zdjecie4.jpg",
+    "opis": "Aranżacja kwiatowa z fontanną",
+    "gora": true
+  }
+]
